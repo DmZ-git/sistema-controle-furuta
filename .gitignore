@@ -1,0 +1,9 @@
+﻿.git/
+*.asv
+*.slxc
+*.autosave
+*.log
+cache/
+simulink_cache/
+slprj/
+*.m~
